@@ -1,17 +1,26 @@
-# resultat_undj
+# Résultat Undj
 
-A new Flutter project.
+Application Flutter qui permet à l'étudiant de saisir ses notes
+et de calculer son résultat du semestre (système LMD).
 
-## Getting Started
+## Fonctionnalités
+- Régime normal et régime spécial
+- Moyenne par module et moyenne générale
+- Matières validées, compensées ou non validées
+- Crédits validés et mention
+- Fonctionne sans internet
+- Testée sur Android (version iOS pas encore testée)
 
-This project is a starting point for a Flutter application.
+## Règles de calcul
+| Régime | Avec TP | Sans TP |
+|---|---|---|
+| Normal | CC 20 % + TP 20 % + Examen 60 % | CC 30 % + Examen 70 % |
+| Spécial | TP 20 % + Examen 80 % | Examen |
 
-A few resources to get you started if this is your first Flutter project:
+## Lancer le projet
+    flutter pub get
+    flutter run
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Auteur
+Mahamat Ibini Mahamat Nour, étudiant en informatique.
+Projet développé avec l'aide d'un assistant IA.

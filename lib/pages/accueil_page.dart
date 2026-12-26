@@ -14,23 +14,18 @@ class AccueilPage extends StatelessWidget {
           children: [
             // Titre de bienvenue
             const Text(
-              "BIENVENUE",
+              "Bienvenue sur\nRésultat Undj",
               style: TextStyle(
-                fontSize: 36,
+                fontSize: 32,
                 fontWeight: FontWeight.bold,
                 color: Colors.white,
               ),
               textAlign: TextAlign.center,
             ),
-            const SizedBox(height: 10),
-            const Text(
-              "Résultat Undj",
-              style: TextStyle(fontSize: 20, color: Colors.white),
-            ),
             const SizedBox(height: 40),
             // Bouton vers le choix du régime
             ElevatedButton.icon(
-              icon: const Icon(Icons.pan_tool, size: 28),
+              icon: const Icon(Icons.touch_app, size: 28), // doigt qui appuie
               label: const Text("Cliquez ici", style: TextStyle(fontSize: 24)),
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.orange,

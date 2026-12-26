@@ -84,7 +84,7 @@ class ResultatPage extends StatelessWidget {
                 border: TableBorder.all(color: Colors.grey, width: 0.5),
                 columns: const [
                   DataColumn(label: Text("Matière")),
-                  DataColumn(label: Text("Note")),
+                  DataColumn(label: Text("Moy")),
                   DataColumn(label: Text("Crédit")),
                   DataColumn(label: Text("Statut")),
                 ],

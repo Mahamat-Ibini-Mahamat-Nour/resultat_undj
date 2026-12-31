@@ -23,4 +23,3 @@ et de calculer son résultat du semestre (système LMD).
 
 ## Auteur
 Mahamat Ibini Mahamat Nour, étudiant en informatique.
-Projet développé avec l'aide d'un assistant IA.
